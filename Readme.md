@@ -1,179 +1,120 @@
-<!-- ============================= BANNER ============================= -->
-<div align="center">
-  <img src="./svgs/banner.svg" alt="Shubhanshu Rao — Software Engineer" width="100%" />
-</div>
+<p align="center">
+  <img src="./svgs/header.svg" width="100%" alt="Shubhanshu Rao, Software Engineer" />
+</p>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=00FF9C&center=true&vCenter=true&width=760&height=45&lines=Software+Engineer+%40+Zarle+Infotech;Full-Stack+%2F%2F+Mobile+%2F%2F+Backend+%2F%2F+Cloud;315%2B+stars+on+open-source+DSA+notes;while+(alive)+%7B+code()%3B+ship()%3B+learn()%3B+%7D" alt="typing" />
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Software+Engineer+%40+Zarle+Infotech;Nearly+2+years+building+web+apps;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+Express+%C2%B7+MongoDB;React+Native+for+iOS+%26+Android;350%2B+stars+on+my+DSA+interview+notes;8.5k%2B+followers+on+LinkedIn" alt="Software Engineer at Zarle Infotech. Nearly 2 years building web apps in React, Next.js, Node.js, Express and MongoDB, plus React Native apps for iOS and Android." />
+</p>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=shubhanshurav&label=visitors&color=00ff9c&style=flat-square" height="24" alt="profile visitors" />
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/shubhanshurav?label=followers&style=flat-square&color=00ff9c&logo=github&logoColor=white" height="24" alt="followers" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/status-open%20to%20work-00ff9c?style=flat-square" height="24" alt="open to work" />
-</div>
+<p align="center">
+  <a href="https://shubhanshu-rao-resume.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/shubhanshurao/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/shubhanshu_rao"><img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" /></a>
+  <a href="mailto:shubhanshurao7037@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<br/>
+<p align="center">
+  <img src="https://img.shields.io/github/followers/shubhanshurav?label=Followers&style=flat-square&logo=github&color=30363d" alt="Followers" />
+  <a href="https://www.linkedin.com/in/shubhanshurao/"><img src="https://img.shields.io/badge/LinkedIn%20followers-8.5k%2B-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="8.5k+ LinkedIn followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=shubhanshurav&label=Profile%20views&color=30363d&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Open%20to-backend%20%26%20full--stack%20roles-2ea043?style=flat-square" alt="Open to backend and full-stack roles" />
+</p>
 
-<!-- ============================= NEOFETCH ============================= -->
+## 👋 About me
 
-## 👨‍💻 About Me
+- 💼 Software Engineer at **[Zarle Infotech](https://www.zarleinfotech.com)** since January 2025: nearly **2 years** shipping client products end to end.
+- 🌐 I build web apps with **React, Next.js, Node.js, Express and MongoDB**.
+- 📱 I build **React Native** apps for **iOS and Android** on the same APIs as the web apps.
+- ⚙️ On the backend: REST APIs, auth and roles, payments, OTP login, file storage and third-party integrations.
+- 📚 My **[DSA interview notes](https://github.com/shubhanshurav/Interview-Preparation-Notes)** have **350+ ⭐** from developers preparing for tech interviews.
+- 👥 **8.5k+ followers** on [LinkedIn](https://www.linkedin.com/in/shubhanshurao/).
+- 🎯 Looking for full-stack, mobile and backend roles.
+- 💬 Ask me about Node.js, Firestore data modeling, Razorpay or Next.js SEO.
 
-<div align="center">
-  <img src="./svgs/about.svg" width="100%" alt="about-me.ts — role, stack, open source and philosophy" />
-</div>
-
-- 📈 &nbsp;**315+ ⭐** on my [DSA Interview Notes](https://github.com/shubhanshurav/Interview-Preparation-Notes) — used by devs prepping for tech interviews
-
-<!-- ============================= EXPERIENCE ============================= -->
-
-## 💼 Experience
-
-<a href="https://www.zarleinfotech.com">
-  <img src="./svgs/experience.svg" width="100%" alt="Software Engineer at Zarle Infotech — active since Jan 2025" />
-</a>
-
-<!-- ============================= PROJECTS ============================= -->
-
-## 🚀 Featured Projects
+## 🌟 Open source & side projects
 
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/shubhanshurav/Interview-Preparation-Notes">
-        <img src="./svgs/card-interview-notes.svg" width="100%" alt="Interview Preparation Notes — 315+ stars" />
-      </a>
+      <a href="https://github.com/shubhanshurav/Interview-Preparation-Notes"><img src="./svgs/card-interview-notes.svg" width="100%" alt="Interview Preparation Notes" /></a>
     </td>
     <td width="50%">
-      <a href="https://github.com/shubhanshurav/DOT-BATCH">
-        <img src="./svgs/card-dot-batch.svg" width="100%" alt="DOT Batch Notes" />
-      </a>
+      <a href="https://github.com/shubhanshurav/DOT-BATCH"><img src="./svgs/card-dot-batch.svg" width="100%" alt="DOT Batch" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/shubhanshurav/NetflixGPT">
-        <img src="./svgs/card-netflixgpt.svg" width="100%" alt="NetflixGPT" />
-      </a>
+      <a href="https://github.com/shubhanshurav/NetflixGPT"><img src="./svgs/card-netflixgpt.svg" width="100%" alt="NetflixGPT" /></a>
     </td>
     <td width="50%">
-      <a href="https://github.com/shubhanshurav/e-Shopping-store">
-        <img src="./svgs/card-eshop.svg" width="100%" alt="e-Shopping Store" />
-      </a>
+      <a href="https://github.com/shubhanshurav/e-Shopping-store"><img src="./svgs/card-eshop.svg" width="100%" alt="e-Shopping Store" /></a>
     </td>
   </tr>
 </table>
 
-<div align="center">
-  <sub>
-    live demos → <a href="https://shubhanshu-netflixgpt.vercel.app/">NetflixGPT</a> ·
-    <a href="https://e-shopping-store.vercel.app/">e-Shopping Store</a> ·
-    <a href="https://edtech-iet.vercel.app/">TecLearn</a> ·
-    <a href="https://shubhanshu-youtube.vercel.app/">YouTube Clone</a>
-  </sub>
-</div>
+🔗 **Live demos:** [NetflixGPT](https://shubhanshu-netflixgpt.vercel.app/) · [e-Shopping Store](https://e-shopping-store.vercel.app/) · [TecLearn](https://edtech-iet.vercel.app/) · [YouTube Clone](https://shubhanshu-youtube.vercel.app/)
 
-<!-- ============================= STACK ============================= -->
-
-## 🛠️ Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,cpp,react,nextjs,redux,tailwind,nodejs,express,firebase&theme=dark&perline=10" alt="skills row 1" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,gcp,aws,docker,terraform,githubactions,git,postman,vercel&theme=dark&perline=10" alt="skills row 2" />
-</div>
-
-<br/>
-
-<div align="center">
-  <sub><code>+ React Native · REST APIs · shadcn/ui · Firestore · CI/CD</code></sub>
-</div>
-
-<!-- ============================= STATS ============================= -->
-
-## 📊 GitHub Stats
+## 🛠️ Tech stack
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=shubhanshurav&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=C9D1D9" width="100%" alt="GitHub stats" />
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=shubhanshurav&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9&card_width=450" width="100%" alt="Top languages" />
-    </td>
+    <td><b>💻 Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,cpp" alt="TypeScript, JavaScript, C++" /></td>
+  </tr>
+  <tr>
+    <td><b>🎨 Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind" alt="React, Next.js, Redux, Tailwind CSS" /></td>
+  </tr>
+  <tr>
+    <td><b>📱 Mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,androidstudio,apple" alt="React Native, Android Studio, iOS" /> &nbsp;<sub>React Native for iOS & Android</sub></td>
+  </tr>
+  <tr>
+    <td><b>⚙️ Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,firebase" alt="Node.js, Express, Firebase" /></td>
+  </tr>
+  <tr>
+    <td><b>🗄️ Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB, MySQL" /></td>
+  </tr>
+  <tr>
+    <td><b>☁️ Cloud & DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,aws,gcp,terraform,githubactions,vercel" alt="Docker, AWS, GCP, Terraform, GitHub Actions, Vercel" /></td>
+  </tr>
+  <tr>
+    <td><b>🧰 Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,postman" alt="Git, Postman" /></td>
   </tr>
 </table>
 
-<div align="center">
-  <img width="70%" src="https://streak-stats.vercel.app?user=shubhanshurav&hide_border=true&background=0D1117&stroke=00FF9C&ring=00FF9C&fire=00FF9C&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=00FF9C&sideLabels=00FF9C&dates=8B949E" alt="contribution streak" />
-</div>
+<sub>Also: REST APIs · Zod · Firestore · shadcn/ui · Razorpay · MSG91 · BunnyCDN</sub>
 
-<!-- ============================= ACTIVITY GRAPH ============================= -->
+## 📊 GitHub stats
 
-## 📈 Contribution Activity
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shubhanshurav&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" height="170" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhanshurav&layout=compact&langs_count=6&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E" height="170" alt="Top languages" />
+</p>
 
-<div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=shubhanshurav&bg_color=0D1117&color=00FF9C&line=00FF9C&point=FFFFFF&area=true&area_color=00FF9C&title_color=00FF9C&hide_border=true" alt="activity graph" />
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=shubhanshurav&hide_border=true&theme=transparent&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E" alt="Contribution streak" />
+</p>
 
-<!-- ============================= SNAKE ============================= -->
-
-## 🐍 Contribution Snake
-
-<div align="center">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubhanshurav/Shubhanshurav/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/shubhanshurav/Shubhanshurav/output/github-contribution-grid-snake.svg" alt="snake eating contributions" />
+    <img src="https://raw.githubusercontent.com/shubhanshurav/Shubhanshurav/output/github-contribution-grid-snake.svg" alt="Contribution graph animation" />
   </picture>
-</div>
+</p>
 
-<!-- ============================= TROPHIES ============================= -->
+## 🎓 Education
 
-## 🏆 Trophies
+**B.Tech, Computer Science and Engineering** · Dr. Bhimrao Ambedkar University, Agra · 2020 – 2024
 
-<div align="center">
-  <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=shubhanshurav&theme=matrix&no-frame=true&column=7&margin-w=8&margin-h=8" alt="trophies" />
-</div>
+## 🤝 Let's connect
 
-<!-- ============================= FORTUNE ============================= -->
+I'm happy to talk about full-stack, mobile or backend roles, interesting products or interview prep. The fastest way to reach me is [email](mailto:shubhanshurao7037@gmail.com) or [LinkedIn](https://www.linkedin.com/in/shubhanshurao/).
 
-## 💬 Dev Humor
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" alt="dev quote" />
-</div>
-
-<div align="center">
-  <img src="https://readme-jokes.vercel.app/api?bgColor=%230D1117&borderColor=%230D1117&qColor=%2300FF9C&aColor=%2300FF9C&textColor=%23C9D1D9&codeColor=%2300FF9C" alt="dev joke" />
-</div>
-
-<!-- ============================= CONNECT ============================= -->
-
-## 🤝 Connect With Me
-
-<div align="center">
-  <a href="https://shubhanshu-rao-resume.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-00FF9C?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/shubhanshu-rao-052320208/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://twitter.com/shubhanshu_rao">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-  </a>
-  <a href="mailto:shubhanshurao7037@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <code>// systems that are simple to reason about and hard to break</code>
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,100:0D1117&height=120&section=footer" alt="footer" />
-</div>
+<p align="center">
+  <img src="./svgs/footer.svg" width="100%" alt="" />
+</p>
